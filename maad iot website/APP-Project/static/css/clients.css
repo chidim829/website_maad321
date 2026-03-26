@@ -1,0 +1,185 @@
+/* .clients-card{
+display:flex;
+align-items:center;
+justify-content:space-between;
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+gap:40px;
+flex-wrap:wrap;
+}
+
+.clients-section h1{
+color:#0B3C6D !important;
+text-align:center;
+font-size:32px;
+margin-bottom:40px;
+}
+
+.clients{
+flex:1;
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+}
+
+.client-card{
+background:#f1f1f1;
+color:#333;
+padding:20px 30px;
+border-radius:8px;
+font-weight:500;
+transition:0.3s;
+}
+
+.client-card:hover{
+transform:translateY(-5px);
+}
+
+.client-feedback{
+flex:1;
+text-align:left;
+}
+
+.client-feedback h3{
+color:#0B3C6D;
+margin-bottom:15px;
+}
+
+.client-feedback p{
+font-size:15px;
+line-height:1.6;
+color:#555;
+}
+
+
+.client-card:nth-child(1),
+.client-card:nth-child(2),
+.client-card:nth-child(3),
+.client-card:nth-child(4){
+background:#FF8C42;  
+color:white;
+}
+
+.client-card:nth-child(1):hover,
+.client-card:nth-child(2):hover,
+.client-card:nth-child(3):hover,
+.client-card:nth-child(4):hover{
+background:#e6762f;
+} */
+
+.clients-section h1{
+color:#0B3C6D !important;   /* force blue */
+text-align:center;
+font-size:32px;
+margin-bottom:40px;
+}
+
+/* MAIN CARD */
+
+.clients-card{
+    padding:20px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+gap:40px;
+flex-wrap:wrap;
+}
+
+/* LEFT SIDE */
+
+.client-feedback{
+flex:1;
+text-align:left;
+}
+
+.client-feedback h3{
+color:#0B3C6D;
+margin-bottom:15px;
+}
+
+.client-feedback p{
+font-size:15px;
+line-height:1.6;
+color:#555;
+}
+
+/* RIGHT SIDE */
+
+.clients{
+flex:1;
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+}
+
+/* DEFAULT CLIENT CARDS */
+
+.client-card{
+background:#F4F8FF;
+padding:30px 40px;
+border-radius:8px;
+font-weight:bold;
+transition:0.3s;
+}
+
+
+
+/* ONLY CLIENT 1 & 2 → LIGHT ORANGE */
+
+.client-card:nth-child(1),
+.client-card:nth-child(2),
+.client-card:nth-child(3),
+.client-card:nth-child(4),
+.client-card:nth-child(5){
+background:#FF8C42;   /* light orange */
+color:white;
+}
+
+/* HOVER */
+
+.client-card:hover{
+transform:translateY(-5px);
+}
+
+/* HOVER FOR ORANGE CARDS */
+
+.client-card:nth-child(1):hover,
+.client-card:nth-child(2):hover,
+.client-card:nth-child(3):hover,
+.client-card:nth-child(4):hover,
+.client-card:nth-child(5):hover{
+background:#e6762f;
+}
+
+.clients{
+display:flex;
+justify-content:center;
+gap:40px;
+margin-top:40px;
+flex-wrap:wrap;
+}
+
+.client-card:hover{
+transform:translateY(-5px);
+}
+
+/* BUTTON */
+.clients-btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: #F26522;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+}

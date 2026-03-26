@@ -1,0 +1,39 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#ffffff;
+color:#0B3C6D;
+line-height:1.6;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+.section{
+padding:80px 10%;
+text-align:center;
+}
+
+.main-title{
+font-size:36px;
+margin:60px 0;
+color:#0B3C6D;
+text-align:center;
+}
+
+/* ANIMATION */
+.fade-in{
+opacity:1;
+transform:translateY(0);
+}
+
+.fade-in.show{
+opacity:1;
+transform:translateY(0);
+}

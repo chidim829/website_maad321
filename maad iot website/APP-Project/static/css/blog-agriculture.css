@@ -1,0 +1,165 @@
+/* 🔥 PROGRESS BAR */
+#progressBar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 0%;
+    background: #F26522;
+    z-index: 9999;
+}
+
+/* 🔥 BREADCRUMB (PATH) */
+.breadcrumb {
+    padding: 20px 10%;
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: #0B3C6D;
+    transition: 0.3s;
+}
+
+.breadcrumb a:hover {
+    color: #F26522;
+    text-decoration: underline;
+}
+
+/* HEADER */
+.blog-header {
+    padding: 40px 10%;
+}
+
+.blog-card {
+    background: #0B3C6D;
+    color: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.blog-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.blog-meta {
+    padding: 20px;
+}
+
+.meta-info {
+    display: flex;
+    gap: 20px;
+    font-size: 14px;
+}
+
+/* LAYOUT */
+.blog-container {
+    display: flex;
+    gap: 40px;
+    padding: 40px 10%;
+}
+
+/* 🔥 TOC */
+.toc {
+    width: 25%;
+    position: sticky;
+    top: 100px;
+    background: #f4f8ff;
+    padding: 20px;
+    border-radius: 10px;
+    height: fit-content;
+}
+
+.toc a {
+    display: block;
+    margin-bottom: 10px;
+    text-decoration: none;
+    color: #333;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* 🔥 HOVER EFFECT */
+.toc a:hover {
+    background: #0B3C6D;
+    color: white;
+    transform: translateX(5px);
+}
+
+/* ACTIVE */
+.toc a.active {
+    color: #F26522;
+    font-weight: bold;
+}
+
+/* BLOG */
+.blog-content {
+    width: 75%;
+}
+
+.blog-content h2 {
+    color: #0B3C6D;
+    margin-top: 30px;
+}
+
+/* 🔥 ACTIONS */
+.blog-actions {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* 🔥 LIKE BUTTON */
+#likeBtn {
+    background: #F26522;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#likeBtn i {
+    margin-right: 5px;
+    transition: 0.3s;
+}
+
+/* 🔥 LIKED STATE */
+#likeBtn.liked {
+    background: #ffe6e6;
+    color: #d60000;
+}
+
+#likeBtn.liked i {
+    color: red;
+}
+
+/* 🔥 SHARE ICONS */
+.share a {
+    margin-right: 15px;
+    font-size: 20px;
+    color: #0B3C6D;
+    transition: 0.3s;
+}
+
+/* 🔥 HOVER EFFECT */
+.share a:hover {
+    color: #F26522;
+    transform: scale(1.2);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .blog-container {
+        flex-direction: column;
+    }
+
+    .toc, .blog-content {
+        width: 100%;
+    }
+}

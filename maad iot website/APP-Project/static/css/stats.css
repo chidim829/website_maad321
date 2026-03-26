@@ -1,0 +1,36 @@
+.stats{
+background:white;
+text-align:center;
+padding:10px 10%;
+}
+
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+margin-top:40px;
+}
+
+.stat-card{
+background:#F4F8FF;
+padding:40px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.stat-card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.stat-card h3{
+font-size:36px;
+color:#F26522;
+margin-bottom:10px;
+}
+
+.stat-card p{
+font-size:16px;
+color:#0B3C6D;
+}

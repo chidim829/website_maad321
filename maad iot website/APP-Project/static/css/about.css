@@ -1,0 +1,31 @@
+.about-section{
+padding:100px 10%;
+background:#eef2f7;
+display:flex;
+justify-content:center;
+}
+
+.about-card-main{
+background:white;
+max-width:900px;
+padding:40px 50px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.about-card-main h2{
+background:#0B3C6D;
+color:white;
+padding: 12px;
+border-radius:8px;
+text-align:center;
+margin:30px 0 15px 0;
+}
+
+.about-text{
+text-align:justify;
+font-size:16px;
+line-height:1.8;
+color:black;
+margin-bottom:20px;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MAAD IoT Solutions</title>
+
+<!-- GLOBAL CSS -->
+<link rel="stylesheet" href="{{ url_for('static', filename='css/global.css') }}">
+
+<!-- SECTION CSS -->
+<link rel="stylesheet" href="{{ url_for('static', filename='css/navbar.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/hero.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/about.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/services.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/tech.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/stats.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/clients.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/blog.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/contact.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/footer.css') }}">
+
+<!-- ICONS -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- 🔥 JINJA INCLUDES -->
+{% include 'navbar.html' %}
+{% include 'hero.html' %}
+{% include 'about.html' %}
+{% include 'services.html' %}
+{% include 'tech.html' %}
+{% include 'stats.html' %}
+{% include 'clients.html' %}
+{% include 'blog.html' %}
+{% include 'contact.html' %}
+{% include 'footer.html' %}
+
+<!-- JS FILES -->
+<script src="{{ url_for('static', filename='js/navbar.js') }}"></script>
+<script src="{{ url_for('static', filename='js/hero.js') }}"></script>
+<script src="{{ url_for('static', filename='js/about.js') }}"></script>
+<script src="{{ url_for('static', filename='js/services.js') }}"></script>
+<script src="{{ url_for('static', filename='js/tech.js') }}"></script>
+<script src="{{ url_for('static', filename='js/stats.js') }}"></script>
+<script src="{{ url_for('static', filename='js/clients.js') }}"></script>
+<!-- <script src="{{ url_for('static', filename='js/blog.js') }}"></script> -->
+<script src="{{ url_for('static', filename='js/contact.js') }}"></script>
+<script src="{{ url_for('static', filename='js/footer.js') }}"></script>
+<script src="{{ url_for('static', filename='js/animation.js') }}"></script>
+
+</body>
+</html>
